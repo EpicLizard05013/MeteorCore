@@ -1,0 +1,38 @@
+command-blocker:
+  not-exist-message: "&cᴛʜɪѕ ᴄᴏᴍᴍᴀɴᴅ ᴅᴏᴇѕ ɴᴏᴛ ᴇxɪѕᴛѕ"
+  blocked-commands:
+    - outhouse
+    - pl
+    - plugins
+    - plugin
+    - ver
+    - version
+    - about
+    - seed
+    - me
+    - "?"
+    - bukkit:pl
+    - bukkit:plugins
+    - bukkit:ver
+    - bukkit:version
+    - bukkit:about
+    - minecraft:me
+    - minecraft:give
+    - give
+    - clear
+
+tower:
+  world: "tower_of_fortune"
+  max-pillars: 12
+  required-players: 2
+  clear-bounds:
+    min-x: 150
+    min-y: 127
+    min-z: -18
+    max-x: 200
+    max-y: 240
+    max-z: 29
+
+rlgl:
+  required-players: 2
+  move-tolerance: 0.14
