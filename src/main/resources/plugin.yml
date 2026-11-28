@@ -1,0 +1,45 @@
+name: MeteorCore
+version: ${project.version}
+main: com.meteor.core.MeteorCore
+api-version: '1.21'
+softdepend: [PlaceholderAPI]
+
+commands:
+  v:
+    description: Toggle visibility of other players in the hub
+  setwarp:
+    aliases: [addwarp]
+    permission: meteor.warps.admin
+  delwarp:
+    aliases: [deletewarp, removewarp]
+    permission: meteor.warps.admin
+  warp:
+    description: Teleport to a warp
+  warps:
+    description: List all warps
+  setspawn:
+    permission: meteor.spawn.admin
+  spawnmaintenance:
+    permission: meteor.spawn.admin
+  spawn:
+    description: Teleport to spawn
+  games:
+    description: Open the games selector menu
+  tower:
+    description: Tower of Fortune commands
+  randomitems:
+    description: Toggle getting 2 random legal items every 5 seconds
+  rlgl:
+    description: Red Light, Green Light commands
+
+permissions:
+  commandblocker.bypass:
+    default: op
+  tower.admin:
+    default: op
+  rlgl.admin:
+    default: op
+  meteor.warps.admin:
+    default: op
+  meteor.spawn.admin:
+    default: op
